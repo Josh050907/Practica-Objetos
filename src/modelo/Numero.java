@@ -21,5 +21,11 @@ public class Numero {
         System.out.println("-------"+suma);
     }
     
+    public double sumar(Numero n1){
+        
+        
+        
+        return this.valor+n1.valor;}
+    
     
 }

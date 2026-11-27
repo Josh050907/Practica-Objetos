@@ -29,7 +29,9 @@ public class Main {
         n2.valor=Double.parseDouble
         (JOptionPane.showInputDialog(null,"ingrese un número porfavor"));
         
-        n1.sumar(n1, n2);
+       // n1.sumar(n1, n2);
+        
+        System.out.println("*******" +n2.sumar(n1));
         
         
     }
