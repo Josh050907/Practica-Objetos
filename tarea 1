@@ -1,0 +1,8 @@
+run:
+Exception in thread "main" java.lang.RuntimeException: Uncompilable code - cannot find symbol
+  symbol:   variable JOptionPane
+  location: class vista.RepasoEstructurado
+	at vista.RepasoEstructurado.main(RepasoEstructurado.java:1)
+C:\Users\User\AppData\Local\NetBeans\Cache\16\executor-snippets\run.xml:111: The following error occurred while executing this line:
+C:\Users\User\AppData\Local\NetBeans\Cache\16\executor-snippets\run.xml:68: Java returned: 1
+BUILD FAILED (total time: 1 second)
